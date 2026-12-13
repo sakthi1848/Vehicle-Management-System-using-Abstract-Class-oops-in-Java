@@ -2,8 +2,9 @@
 
 A Java OOP demonstration of abstract classes and inheritance simulating `Car` and `Bike` lifecycle operations (start, drive, refuel, stop).
 
-## 🔗 Repository & Quick Links
+## 🚀 Live Demo & Repository
 
+- **Live URL:** https://sakthi1848.github.io/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/
 - **Repository:** https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java
 - **Main Source File:** [Main.java](https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/blob/main/Main.java)
 - **Author Profile:** https://github.com/sakthi1848
@@ -19,11 +20,16 @@ A Java OOP demonstration of abstract classes and inheritance simulating `Car` an
 | # | File | Language | Description |
 | --- | --- | --- | --- |
 | 1 | [Main.java](https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/blob/main/Main.java) | Java | Vehicle, Car, Bike classes and simulation driver |
+| 2 | [index.html](https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/blob/main/index.html) | HTML5 / CSS3 / JS | Interactive browser demo & simulator |
 
 ## 🛠️ Repository Structure
 
 ```text
 Vehicle-Management-System-using-Abstract-Class-oops-in-Java/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+├── index.html
 ├── Main.java
 └── README.md
 ```
@@ -41,6 +47,11 @@ java Main
 
 - Java
 - OOP (Abstract Classes & Inheritance)
+
+## ⚙️ Deployment
+
+- **Entry Point (`index.html`):** Interactive web simulation served at https://sakthi1848.github.io/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/
+- **GitHub Pages Workflow (`.github/workflows/deploy.yml`):** Automatically deploys the static web demo to GitHub Pages on every push to `main`.
 
 ## 👤 Author
 
