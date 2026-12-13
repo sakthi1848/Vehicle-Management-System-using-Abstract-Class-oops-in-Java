@@ -7,7 +7,6 @@ A Java OOP demonstration of abstract classes and inheritance simulating `Car` an
 - **Repository:** https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java
 - **Main Source File:** [Main.java](https://github.com/sakthi1848/Vehicle-Management-System-using-Abstract-Class-oops-in-Java/blob/main/Main.java)
 - **Author Profile:** https://github.com/sakthi1848
-- **Web Showcase Hub:** https://sakthi1848.github.io/WebInterface---Projects/
 
 ## ✨ Key Features
 
@@ -47,5 +46,4 @@ java Main
 
 - **Sakthivel S**
 - **GitHub:** [@sakthi1848](https://github.com/sakthi1848)
-- **Project Hub:** [Web Projects Showcase](https://sakthi1848.github.io/WebInterface---Projects/)
 - **Department:** B.E. CSE — Cyber Security
